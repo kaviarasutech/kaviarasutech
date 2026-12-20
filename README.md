@@ -1,70 +1,81 @@
 
-# Kaviarasu B
-### Artificial Intelligence and Data Science Undergraduate
+<div align="center">
 
-I am an undergraduate student pursuing Artificial Intelligence and Data Science, with an interest in software development, intelligent systems and data-driven technologies.
+# KAVIARASU B
 
-I enjoy exploring new technologies, strengthening my programming knowledge and applying analytical thinking to solve practical problems. My focus is on developing strong technical foundations and gaining hands-on experience through continuous learning and project development.
+**Artificial Intelligence & Data Science Undergraduate**
+
+Interested in Artificial Intelligence, Data Science and Software Development.
+
+[![GitHub](https://img.shields.io/badge/GitHub-kaviarasutech-181717?style=flat-square&logo=github)](https://github.com/kaviarasutech)
+[![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+
+</div>
 
 ---
 
 ## About Me
 
-- Pursuing an undergraduate degree in Artificial Intelligence and Data Science.
-- Interested in software development and emerging technologies.
-- Developing programming and problem-solving abilities.
-- Exploring the applications of Artificial Intelligence and Machine Learning.
-- Focused on building practical projects and improving technical skills.
+I am an undergraduate student pursuing Artificial Intelligence and Data Science, with an interest in software development, intelligent systems and data-driven technologies.
+
+I enjoy exploring emerging technologies, strengthening my programming knowledge and applying analytical thinking to practical problems. My focus is on developing strong technical foundations through continuous learning and hands-on project development.
 
 ## Technical Skills
 
-**Programming Languages**
-- Python
+**Programming**
 
-**Data Science and Analytics**
-- NumPy
-- Pandas
-- Data Analysis
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Artificial Intelligence**
-- Machine Learning Fundamentals
-- Artificial Intelligence Fundamentals
+**Data Science & Analytics**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
 **Development Tools**
-- Git
-- GitHub
-- Visual Studio Code
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ## Areas of Interest
 
 - Artificial Intelligence
 - Machine Learning
 - Deep Learning
-- Data Science
-- Data Analytics
-- Software Engineering
+- Data Science and Analytics
+- Software Development
 - Intelligent Applications
 
-## Current Learning
+## Current Focus
 
-- Advanced Python Programming
-- Data Structures and Algorithms
-- Database Management and SQL
-- Machine Learning
-- Software Development Practices
+- Strengthening Python and programming fundamentals
+- Practising Data Structures and Algorithms
+- Exploring Machine Learning concepts
+- Learning SQL and database management
+- Developing practical technical projects
 
 ## Projects
 
-I am working towards developing practical projects that demonstrate my programming, analytical and technical abilities.
+Working on practical projects to strengthen my programming, analytical and problem-solving abilities.
 
-More projects and implementations will be added as I continue learning.
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default)
+Project repositories will be updated as development progresses.
 
 ---
 
-**Continuous Learning | Problem Solving | Practical Development**
+## GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kaviarasutech&show_icons=true&hide_border=true&theme=default" height="160" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaviarasutech&layout=compact&hide_border=true&theme=default" height="160" alt="Most used languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+*Continuous Learning • Problem Solving • Practical Development*
+
+</div>
