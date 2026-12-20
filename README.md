@@ -35,3 +35,13 @@ I'm passionate about technology, programming, and building intelligent solutions
 ![Data Science](https://img.shields.io/badge/Data_Science-4B8BBE?style=for-the-badge)
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6A5ACD?style=for-the-badge)
 
+---
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default" height="165" />
+</p>
+
+
