@@ -1,26 +1,39 @@
 
-# Thunder
-### Artificial Intelligence & Data Science Undergraduate
+# Kaviarasu B
+### Artificial Intelligence and Data Science Undergraduate
 
-An undergraduate student focused on Artificial Intelligence, Data Science and Software Development. Interested in applying programming and analytical thinking to solve practical problems and build technology-driven solutions.
+I am an undergraduate student pursuing Artificial Intelligence and Data Science, with an interest in software development, intelligent systems and data-driven technologies.
+
+I enjoy exploring new technologies, strengthening my programming knowledge and applying analytical thinking to solve practical problems. My focus is on developing strong technical foundations and gaining hands-on experience through continuous learning and project development.
 
 ---
 
-## About
+## About Me
 
-- Pursuing Artificial Intelligence and Data Science.
-- Developing programming and problem-solving skills.
-- Exploring machine learning and data-driven technologies.
-- Interested in building practical software and AI applications.
+- Pursuing an undergraduate degree in Artificial Intelligence and Data Science.
+- Interested in software development and emerging technologies.
+- Developing programming and problem-solving abilities.
+- Exploring the applications of Artificial Intelligence and Machine Learning.
+- Focused on building practical projects and improving technical skills.
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Analysis | NumPy, Pandas |
-| AI & ML | Machine Learning |
-| Development Tools | Git, GitHub, VS Code |
+**Programming Languages**
+- Python
+
+**Data Science and Analytics**
+- NumPy
+- Pandas
+- Data Analysis
+
+**Artificial Intelligence**
+- Machine Learning Fundamentals
+- Artificial Intelligence Fundamentals
+
+**Development Tools**
+- Git
+- GitHub
+- Visual Studio Code
 
 ## Areas of Interest
 
@@ -29,15 +42,22 @@ An undergraduate student focused on Artificial Intelligence, Data Science and So
 - Deep Learning
 - Data Science
 - Data Analytics
-- Software Development
+- Software Engineering
+- Intelligent Applications
 
 ## Current Learning
 
-- Data Structures and Algorithms
 - Advanced Python Programming
-- Machine Learning Fundamentals
+- Data Structures and Algorithms
 - Database Management and SQL
-- Practical Project Development
+- Machine Learning
+- Software Development Practices
+
+## Projects
+
+I am working towards developing practical projects that demonstrate my programming, analytical and technical abilities.
+
+More projects and implementations will be added as I continue learning.
 
 ## GitHub Statistics
 
@@ -47,4 +67,4 @@ An undergraduate student focused on Artificial Intelligence, Data Science and So
 
 ---
 
-*Focused on continuous learning and practical development.*
+**Continuous Learning | Problem Solving | Practical Development**
