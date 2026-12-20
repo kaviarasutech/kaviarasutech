@@ -1,47 +1,62 @@
 
-# Hi, I'm Kaviarasu B
+# Hi, I'm Thunder 👋
 
 ### Artificial Intelligence & Data Science Undergraduate
 
-I'm passionate about technology, programming, and building intelligent solutions.
+I'm an undergraduate student passionate about technology, problem-solving and building practical solutions using data and intelligent systems.
 
-- 🐍 Currently learning Python
-- 🤖 Exploring Artificial Intelligence & Machine Learning
-- 📊 Interested in Data Science and Data Analytics
-- 💻 Developing problem-solving and programming skills
-- 🚀 Working towards becoming an AI/ML Engineer
+I enjoy exploring how software, data and artificial intelligence can be used to solve real-world problems. I'm continuously improving my technical knowledge through hands-on learning, programming and project development.
+
+---
+
+### About Me
+
+- 🎓 Undergraduate in Artificial Intelligence & Data Science
+- 💻 Interested in software development and intelligent applications
+- 🤖 Exploring Machine Learning and Artificial Intelligence
+- 📊 Interested in data analysis and data-driven solutions
+- 🚀 Focused on developing practical technical skills
+
+### Technical Skills
+
+**Programming Languages**
+- Python
+
+**Data Science & AI**
+- NumPy
+- Pandas
+- Machine Learning
+
+**Tools & Technologies**
+- Git
+- GitHub
+- Visual Studio Code
 
 ### Areas of Interest
+
 - Artificial Intelligence
 - Machine Learning
 - Deep Learning
 - Data Science
+- Data Analytics
 - Software Development
-  
----
 
-## 🛠️ Tech Stack & Tools
+### Current Focus
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-### Currently Exploring
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data_Science-4B8BBE?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6A5ACD?style=for-the-badge)
+- Strengthening programming and problem-solving skills
+- Learning Data Structures and Algorithms
+- Exploring Machine Learning concepts
+- Developing practical projects
+- Improving software development practices
 
 ---
 
-## GitHub Activity
+### GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default" height="165" />
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default)
 
+---
+
+*Always learning, experimenting and building.*
