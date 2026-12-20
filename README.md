@@ -1,5 +1,5 @@
 
-# Hi, I'm Thunder 👋
+# Hi, I'm Kaviarasu B👋
 
 ### Artificial Intelligence & Data Science Undergraduate
 
